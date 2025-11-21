@@ -1,0 +1,13 @@
+{
+  "name": "tts-proxy",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
